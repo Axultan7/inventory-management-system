@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="apigateway" />
+      </profile>
+      <profile name="Annotation profile for inventoryservice" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar" />
+        </processorPath>
+        <module name="salesservice" />
+        <module name="authservice" />
+        <module name="productservice" />
+        <module name="inventoryservice" />
+        <module name="auditservice" />
+        <module name="returnservice" />
+        <module name="settingsservice" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="apigateway" options="-parameters" />
+      <module name="auditservice" options="-parameters" />
+      <module name="authservice" options="-parameters" />
+      <module name="inventoryservice" options="-parameters" />
+      <module name="productservice" options="-parameters" />
+      <module name="returnservice" options="-parameters" />
+      <module name="salesservice" options="-parameters" />
+      <module name="settingsservice" options="-parameters" />
+    </option>
+  </component>
+</project>
